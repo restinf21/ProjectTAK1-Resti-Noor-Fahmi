@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Login_Negatif_Login user account unregistered</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5c996e62-16be-4f94-b8bd-5156ce8e8592</testCaseGuid>
+</TestCaseEntity>

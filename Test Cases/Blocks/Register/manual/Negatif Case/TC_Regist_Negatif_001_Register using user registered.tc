@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Regist_Negatif_001_Register using user registered</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ede6643c-36e6-4a40-8bbd-c959f7cb46b9</testCaseGuid>
+</TestCaseEntity>

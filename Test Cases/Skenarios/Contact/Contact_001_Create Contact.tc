@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Contact_001_Create Contact</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b862b5c8-18eb-4ddc-ac4c-8e9570f62aef</testCaseGuid>
+</TestCaseEntity>

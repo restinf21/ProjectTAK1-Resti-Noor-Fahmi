@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Contact_002_Create Contact with empty mesage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e3472492-3231-48c3-9cef-f9409bbf23c1</testCaseGuid>
+</TestCaseEntity>

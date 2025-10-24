@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Regist_002_regist using user registered</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>629e8ab9-5cbf-4e7e-86c9-0d70b62c4e7f</testCaseGuid>
+</TestCaseEntity>

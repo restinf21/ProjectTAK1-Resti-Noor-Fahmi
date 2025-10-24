@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Login_Negatif_Login using incorrect passw</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>01d69e7d-d861-40b8-87ed-40dd7042dc29</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Regist_Positif_001_Register using new email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5e8b89d0-312c-4f3a-8599-dc0c49ec335b</testCaseGuid>
+</TestCaseEntity>

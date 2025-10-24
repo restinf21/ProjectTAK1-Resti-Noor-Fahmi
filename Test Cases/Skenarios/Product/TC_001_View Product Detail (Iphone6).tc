@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_001_View Product Detail (Iphone6)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f6379765-5512-4d97-91c4-b31d269b3c8e</testCaseGuid>
+</TestCaseEntity>
